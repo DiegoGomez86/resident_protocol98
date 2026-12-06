@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Resident Protocol 98 — WebGL Edition</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.4/p5.min.js"></script>
+</head>
+<body>
+  <div id="game-container"></div>
+
+  <!-- Controles táctiles para celular al escanear el Código QR -->
+  <div id="touch-ui" class="hidden">
+    <div class="dpad">
+      <button data-key="W" class="btn-dpad up">▲</button>
+      <div class="dpad-mid">
+        <button data-key="A" class="btn-dpad left">◀</button>
+        <button data-key="S" class="btn-dpad down">▼</button>
+        <button data-key="D" class="btn-dpad right">▶</button>
+      </div>
+    </div>
+    <div class="actions">
+      <button data-key="E" class="btn-act act-a">A<br><span>USAR</span></button>
+      <button data-key="F" class="btn-act act-x">X<br><span>LUZ</span></button>
+      <button data-key="P" class="btn-act act-y">Y<br><span>PUZLE</span></button>
+      <button data-key="C" class="btn-act act-lb">CAM</button>
+      <button data-key="SH" class="btn-act act-rb">SHD</button>
+      <button data-key="ESC" class="btn-act act-p">II</button>
+    </div>
+  </div>
+
+  <button id="toggle-touch-btn" title="Mostrar/Ocultar controles táctiles">🎮 TOUCH</button>
+  <script src="sketch.js"></script>
+</body>
+</html>
